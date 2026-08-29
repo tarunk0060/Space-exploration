@@ -1,0 +1,47 @@
+@font-face {
+    src: url("font/Nevera-Regular.otf");
+    font-family: Nevera-Regular;
+}
+
+body{
+    color: #a6afb5;
+    text-align: center;
+    font-family: Nevera-Regular;
+    margin: 0;
+    background-color: black;
+}
+
+.hero{
+    background-image: url("img/Floating Music Video GIF by Epitaph Records.gif");
+    background-size: cover;
+    padding: 10px 0 500px 0;
+}
+
+.btn{
+    padding:5px 10px 5px 10px;
+    background: #a6afb5;
+    border: none;
+    font-family: Nevera-Regular;
+}
+
+.highlight{
+    border-bottom: 4px solid white;
+}
+
+#main-logo{
+    align-content: center;
+    width: 100px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.title{
+    text-shadow: 0 0 2px #a6afb5;
+}
+
+.Terms{
+    font-size: 10px;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: underline;
+}
